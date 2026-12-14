@@ -126,18 +126,18 @@ alias \
 # mac only
 if [[ "$OSTYPE" == "darwin"* ]]; then
   alias \
-    ls="gls --group-directories-first --color=always -h" \
-    ll="gls --group-directories-first --color=always -hl" \
-    la="gls --group-directories-first -lah --color=always"
+    ls="gls --color=always -h" \
+    ll="gls --color=always -hl" \
+    la="gls -lah --color=always"
   alias head="ghead"
   alias sed="gsed"
   alias tail="gtail"
   alias date="gdate"
 else
   alias \
-    ls="ls --group-directories-first --color=always -h" \
-    ll="ls --group-directories-first --color=always -hl" \
-    la="ls --group-directories-first -lah --color=always"
+    ls="ls --color=always -h" \
+    ll="ls --color=always -hl" \
+    la="ls -lah --color=always"
 fi
 
 alias \
